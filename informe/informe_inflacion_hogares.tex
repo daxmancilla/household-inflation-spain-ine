@@ -1,0 +1,430 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-noshorthands,es-nodecimaldot]{babel}
+\usepackage{needspace}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{caption}
+\usepackage{float}
+\usepackage{amsmath}
+\usepackage{enumitem}
+\usepackage{setspace}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage[round]{natbib}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{azul}{HTML}{1F4E79}
+\titleformat{\section}{\large\bfseries\color{azul}}{\thesection.}{0.6em}{}
+\titleformat{\subsection}{\normalsize\bfseries\color{azul}}{\thesubsection}{0.6em}{}
+\captionsetup{font=small,labelfont=bf,justification=raggedright,singlelinecheck=false}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setstretch{1.12}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{gray}La inflación de cada hogar en España, 2021-2025}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\graphicspath{{../resultados/figuras/}}
+
+\input{tablas/cifras.tex}
+
+\newcommand{\nota}[1]{\par\vspace{4pt}{\footnotesize\setlength{\parskip}{0pt}\raggedright #1\par}}
+
+\begin{document}
+
+%----------------------------------------------------------------------------
+\begin{titlepage}
+\vspace*{3cm}
+{\color{azul}\rule{\textwidth}{1pt}}\\[0.6cm]
+{\LARGE\bfseries La inflación de cada hogar en España, 2021-2025\par}
+\vspace{0.6cm}
+{\large Diferencias por nivel de gasto, edad, vivienda, calefacción y territorio, con los microdatos de la Encuesta de Presupuestos Familiares 2024 y el Índice de Precios de Consumo\par}
+\vspace{0.4cm}
+{\color{azul}\rule{\textwidth}{1pt}}\\[2.5cm]
+{\large Dax Mancilla\par}
+\vspace{0.3cm}
+{\normalsize Economista\par}
+\vfill
+{\normalsize Madrid, diciembre de 2026\par}
+\end{titlepage}
+
+\tableofcontents
+\newpage
+
+%----------------------------------------------------------------------------
+\section*{Resumen ejecutivo}
+\addcontentsline{toc}{section}{Resumen ejecutivo}
+
+Entre 2020 y 2025 el Índice de Precios de Consumo (IPC) subió un \ipcAcum{} \%, con un máximo del 8,4 \% en 2022. Esa cifra resume la cesta media del país, pero cada hogar compra una cesta distinta. Este informe calcula la inflación de cada uno de los \nHogares{} hogares de la Encuesta de Presupuestos Familiares (EPF) de 2024, que representan a \nHogaresPob{} millones de hogares, combinando lo que gasta cada hogar en 382 productos con la evolución del precio de cada producto en el IPC.
+
+Los principales resultados son los siguientes:
+
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item \textbf{La inflación acumulada varió mucho entre hogares.} La mediana fue del \pmed{} \%, pero el 10 \% de hogares con menos inflación tuvo menos del \pdiez{} \% y el 10 \% con más inflación, más del \pnoventa{} \%. El \pctSobreTreinta{} \% de los hogares superó el 30 \%.
+\item \textbf{Los hogares de menor gasto tuvieron más inflación.} El quintil de menor gasto por unidad de consumo acumuló un \qUnoAcum{} \% y el de mayor gasto, un \qCincoAcum{} \%. La diferencia se concentró en 2022 (\qUnoVeintidos{} \% frente a \qCincoVeintidos{} \%). Se debe a que los alimentos y la energía, que subieron más que la media, pesan más en su cesta.
+\item \textbf{Las mayores diferencias no dependen del nivel de gasto.} La inflación acumulada fue del \edadSetentaycinco{} \% en los hogares cuya persona de referencia tiene 75 años o más y del \edadMenos{} \% en los de menores de 35; del \rural{} \% en zonas poco pobladas y del \urbano{} \% en zonas densamente pobladas; y del \gasoleo{} \% en los hogares que se calientan con gasóleo, frente al \gasNat{} \% de los que usan gas natural.
+\item \textbf{El alquiler medido por el IPC subió poco.} Los hogares que pagan un alquiler de mercado tuvieron la menor inflación (\alquilerMercado{} \%), porque el alquiler es el \pesoAlquilerMercado{} \% de su gasto y su índice solo subió un \pAlquiler{} \%. El IPC mide el alquiler de todos los contratos vigentes, no el de los nuevos, y no incluye las cuotas hipotecarias, de modo que este resultado no refleja el coste de quien buscó vivienda en esos años.
+\item \textbf{Las pensiones subieron menos que los precios de los hogares de pensionistas.} La revalorización general de las pensiones contributivas acumuló un \revalAcum{} \% entre 2020 y 2025, mientras que la inflación media de los hogares que viven sobre todo de una pensión de jubilación fue del \pensInfl{} \%. En 2022 la pensión subió un 2,5 \% y los precios de estos hogares, un 8,6 \%.
+\item \textbf{En una regresión con todas las características a la vez}, la brecha entre el quintil de menor y de mayor gasto baja de \brechaQ{} a \brechaQctrl{} punto. La tenencia de la vivienda y el tipo de calefacción explican más diferencias entre hogares que el nivel de gasto. Ser pensionista deja de tener efecto propio cuando se controla por edad, vivienda, zona y calefacción.
+\end{itemize}
+
+Los resultados se mantienen con un índice de Lowe, con la cesta de la EPF de 2023 y con quintiles de ingreso en lugar de gasto. La brecha entre el primer y el quinto quintil oscila entre \robQmin{} y \robQmax{} puntos según el cálculo, y siempre es positiva. Si el cálculo se hace solo con los 13 grupos del IPC, la mayor parte de las diferencias desaparece, porque se originan dentro de los grupos: el alquiler y la calefacción están en el mismo grupo que la electricidad.
+
+\newpage
+%----------------------------------------------------------------------------
+\section{Introducción}
+
+La inflación oficial mide el encarecimiento de la cesta de consumo del conjunto de los hogares. Como esa cesta se pondera por el gasto, los hogares que más gastan pesan más en ella \citep{prais1959}. Un hogar de bajos ingresos dedica una parte mayor de su presupuesto a alimentos y a la factura de la luz, y un hogar con más ingresos gasta más en restaurantes, viajes y transporte. Cuando los precios de unos productos suben mucho más que los de otros, como pasó con la energía y los alimentos en 2021-2023, la inflación que soporta cada hogar puede alejarse bastante de la oficial \citep{kaplan2017,jaravel2021}.
+
+En España este tema ya se ha estudiado. \citet{basso2023} calcularon la inflación de cada hogar con los microdatos de la EPF y los índices del IPC. El \citet{bde2023} estimó que, entre agosto de 2021 y septiembre de 2022, el 30 \% de hogares con menos renta tuvo una inflación del 11,3 \%, frente al 9,7 \% del 30 \% con más renta. Desde 2022 EsadeEcPol publica cada año la inflación por decil de renta; para 2025 estimó un 3 \% en el primer decil y un 2,4 \% en los de renta alta \citep{esade2025}.
+
+Este informe aporta tres cosas. Primero, mide la inflación acumulada de todo el episodio, de 2021 a 2025, y no solo la de un año. Segundo, la mide con la EPF de 2024 y con el IPC en la nueva clasificación de consumo (ECOICOP versión 2), que el INE adoptó en enero de 2026. Tercero, compara muchas características del hogar a la vez con modelos de regresión, para saber cuáles explican de verdad las diferencias, y contrasta la inflación de los hogares de pensionistas con la revalorización de las pensiones.
+
+El informe está organizado así. La sección 2 describe los datos y la sección 3, el método. La sección 4 compara los resultados agregados con el IPC oficial. La sección 5 presenta la inflación por tipo de hogar, la sección 6 los modelos y la sección 7 las pruebas de robustez. La sección 8 resume las limitaciones y la 9 concluye.
+
+%----------------------------------------------------------------------------
+\section{Datos}
+
+\subsection{Encuesta de Presupuestos Familiares 2024}
+
+La EPF del INE recoge el gasto anual de unos 20.000 hogares en todos los bienes y servicios de consumo, con un factor de elevación que permite obtener resultados para el conjunto de hogares de España. El fichero de gastos de 2024 tiene \nLineas{} registros, uno por hogar y producto, y clasifica el gasto en 382 códigos de la clasificación COICOP 2018.
+
+Se usa el gasto monetario, es decir, lo que el hogar paga. Se excluyen el alquiler imputado a los propietarios, el autoconsumo y el salario en especie, como hace el IPC. Con ese gasto se calcula la proporción que cada producto representa en el presupuesto de cada hogar. Las características del hogar se toman del fichero de hogares: edad y estudios de la persona de referencia, tenencia de la vivienda, grado de urbanización, tamaño del municipio, fuente principal de ingresos, tipo de hogar, energía de la calefacción, país de nacimiento y comunidad autónoma.
+
+Para ordenar a los hogares por su nivel de vida se usa el gasto monetario por unidad de consumo, con la escala de la OCDE modificada (1 para el primer adulto, 0,5 para cada persona de 14 años o más y 0,3 para cada menor de 14). Los quintiles y deciles se forman con el factor de elevación, de modo que cada uno contiene el mismo número de hogares de la población. Se usa el gasto en lugar del ingreso porque la EPF solo publica el ingreso en intervalos. La sección 7 repite el análisis con quintiles de ingreso.
+
+\subsection{Índice de Precios de Consumo}
+
+Los precios son las medias anuales de 2020 a 2025 de los índices del IPC nacional, base 2025, publicados por el INE en sus tablas de grupos, subgrupos, clases y subclases. Desde enero de 2026 el IPC usa la clasificación ECOICOP versión 2 y el INE ha recalculado con ella toda la serie, de modo que los índices de 2020 a 2025 están ya en la nueva clasificación. La media anual del índice general reproduce la inflación oficial de cada año (3,1 \% en 2021, 8,4 \% en 2022, 3,5 \% en 2023, 2,8 \% en 2024 y 2,7 \% en 2025).
+
+\subsection{Correspondencia entre productos y precios}
+
+La EPF de 2024 y el IPC comparten las clases de cuatro dígitos, pero el quinto dígito no siempre designa el mismo producto. Por ejemplo, el código 01124 es carne de ave en la EPF y la subclase 01124 del IPC son los despojos. Por eso cada producto de la EPF se asigna a un índice del IPC por su nombre. Cuando la clase del IPC tiene varias subclases, el producto se asigna a la subclase que le corresponde, con una tabla de correspondencias revisada a mano. Cuando la clase tiene una sola subclase, se usa el índice de la clase. Si el índice no existe para todo el periodo, se toma el del nivel superior.
+
+Con este criterio, el \cobSub{} \% del gasto monetario se valora con índices de subclase, el \cobClase{} \% con índices de clase y menos del 2 \% con índices de subgrupo o de grupo. Se usan 117 subclases del IPC.
+
+%----------------------------------------------------------------------------
+\section{Método}
+
+\subsection{Inflación de cada hogar}
+
+Sea $s_{hi}$ la proporción del gasto monetario del hogar $h$ en el producto $i$ en 2024 y $P_{it}$ la media anual del índice de precios asociado al producto en el año $t$. La inflación del hogar en el año $t$ es la media de las variaciones de precio de los productos que compra, ponderada por su cesta:
+\begin{equation}
+\pi_{ht} = \sum_i s_{hi} \left( \frac{P_{it}}{P_{i,t-1}} - 1 \right), \qquad t = 2021, \dots, 2025.
+\end{equation}
+La inflación acumulada de 2021 a 2025 encadena las cinco tasas anuales:
+\begin{equation}
+\Pi_h = \prod_{t=2021}^{2025} (1 + \pi_{ht}) - 1 .
+\end{equation}
+Es el mismo procedimiento que siguen \citet{basso2023} y \citet{esade2025}: la cesta de cada hogar se mantiene fija y se le aplican las variaciones de precio de cada producto. La inflación acumulada se puede descomponer en la contribución de cada producto, que es la suma, año a año, de su peso por su variación de precio, multiplicada por el índice acumulado del hogar al inicio del año. Las contribuciones suman exactamente la inflación acumulada. Se agrupan en seis componentes: alimentos y bebidas no alcohólicas; electricidad, gas y otros combustibles; carburantes; alquiler; restaurantes y alojamiento; y el resto.
+
+Como prueba de robustez se calcula también un índice de Lowe, que mide cuánto habría costado cada año comprar las mismas cantidades que el hogar compró en 2024 \citep{ilo2020}:
+\begin{equation}
+\Pi_h^{L} = \frac{\sum_i s_{hi} \, P_{i,2025}/P_{i,2024}}{\sum_i s_{hi} \, P_{i,2020}/P_{i,2024}} - 1 .
+\end{equation}
+Las dos fórmulas difieren en cómo tratan los productos cuyo precio relativo cambió mucho. La encadenada aplica los pesos de 2024, que ya incluyen la subida de los alimentos y la energía, a todos los años, y por eso da más peso a esos productos. La de Lowe valora las cantidades de 2024 a los precios de 2020, cuando esos productos eran más baratos, y les da menos peso.
+
+\subsection{Agregados nacionales}
+
+La inflación media de los hogares se puede agregar de dos maneras \citep{prais1959}. El agregado democrático da a cada hogar el mismo peso, con el factor de elevación. El agregado plutocrático pondera cada hogar por su gasto, que es lo que hace el IPC. La comparación del agregado plutocrático con el IPC oficial sirve para validar el cálculo.
+
+\subsection{Modelos estadísticos}
+
+Las diferencias entre grupos se solapan: los hogares de más edad viven más a menudo en zonas poco pobladas, tienen la vivienda en propiedad y gastan menos. Para separar el peso de cada característica se estima por mínimos cuadrados ponderados con el factor de elevación:
+\begin{equation}
+\Pi_h = \alpha + \mathbf{x}_h' \boldsymbol{\beta} + \varepsilon_h ,
+\end{equation}
+donde $\mathbf{x}_h$ incluye el quintil de gasto, la edad, la tenencia de la vivienda, el grado de urbanización, el tipo de hogar, la calefacción, la fuente principal de ingresos, el país de nacimiento, los estudios y la comunidad autónoma. Los errores estándar son robustos a la heterocedasticidad (HC1). Los coeficientes son asociaciones: indican cuánto más inflación tuvo un hogar con una característica que otro igual en todo lo demás, no un efecto causal.
+
+La misma ecuación se estima por regresión cuantílica en los percentiles 10, 50 y 90 \citep{koenker1978}, para ver si una característica pesa igual en los hogares con poca inflación que en los que tuvieron mucha.
+
+Por último, se estiman curvas de Engel con la forma de \citet{working1943} y \citet{leser1963}, que relacionan el peso de cada componente en la cesta con el logaritmo del gasto por unidad de consumo:
+\begin{equation}
+w_{hk} = a_k + b_k \ln x_h + \mathbf{z}_h' \boldsymbol{\gamma}_k + u_{hk} ,
+\end{equation}
+donde $w_{hk}$ es la proporción del gasto del hogar en el componente $k$, $x_h$ el gasto por unidad de consumo y $\mathbf{z}_h$ el tamaño del hogar, la edad, la urbanización y la comunidad autónoma. La elasticidad gasto del componente es $e_k = 1 + b_k/\bar{w}_k$. Un valor menor que uno indica un bien necesario, cuyo peso baja a medida que el hogar gasta más. Las curvas de Engel explican por qué la inflación de alimentos y energía recae más en los hogares de menor gasto.
+
+%----------------------------------------------------------------------------
+\section{Validación frente al IPC oficial}
+
+El cuadro~\ref{tab:validacion} compara la inflación anual del agregado plutocrático con la del IPC. La inflación acumulada de 2021 a 2025 es del \pluAcum{} \%, frente al \ipcAcum{} \% oficial. Por años, el cálculo con la EPF da algo menos inflación en 2021 y 2022 y algo más en 2023. Hay dos razones. El IPC actualiza sus ponderaciones cada año y las enlaza en diciembre, mientras que aquí se aplica la cesta de 2024 a todo el periodo. Además, la EPF recoge menos gasto en algunos productos, como el tabaco o la restauración, que las fuentes con las que el INE pondera el IPC.
+
+\begin{table}[H]
+\centering\small
+\caption{Inflación media anual del IPC y de los agregados calculados con la EPF (\%)}
+\label{tab:validacion}
+\input{tablas/T1_validacion.tex}
+\nota{Agregado plutocrático: media de la inflación de los hogares ponderada por su gasto, como en el IPC. Agregado democrático: cada hogar pesa lo mismo. Fuente: elaboración propia con la EPF 2024 y el IPC base 2025 (INE).}
+\end{table}
+
+El agregado democrático acumula un \demAcum{} \%, algo más que el plutocrático. La diferencia es pequeña, pero indica que el hogar medio tuvo algo más de inflación que la media ponderada por el gasto, que es la que mide el IPC.
+
+%----------------------------------------------------------------------------
+\section{La inflación de los hogares}
+
+\subsection{Distribución}
+
+La figura~\ref{fig:dist} muestra la distribución de la inflación acumulada entre hogares. La mediana es el \pmed{} \%, el percentil 10 el \pdiez{} \% y el percentil 90 el \pnoventa{} \%. El \pctSobreTreinta{} \% de los hogares acumuló más del 30 \%. La dispersión es amplia porque los precios de los productos se movieron de forma muy desigual (cuadro~\ref{tab:precios}). Los alimentos subieron un \pAlim{} \%, con el aceite por encima del 60 \%; la electricidad, un \pElec{} \%; el gasóleo de calefacción, un \pGasoleoCal{} \%. En cambio, el gas natural solo subió un \pGasNat{} \% y el alquiler de vivienda, un \pAlquiler{} \%.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{F5_distribucion.png}
+\caption{Distribución de la inflación acumulada 2021-2025 entre los hogares}
+\label{fig:dist}
+\nota{Hogares ponderados por el factor de elevación. Fuente: elaboración propia con la EPF 2024 y el IPC (INE).}
+\end{figure}
+
+\begin{table}[H]
+\centering\small
+\caption{Variación de las medias anuales de algunos componentes del IPC (\%)}
+\label{tab:precios}
+\input{tablas/T2_precios.tex}
+\nota{Fuente: IPC base 2025, clasificación ECOICOP versión 2 (INE).}
+\end{table}
+
+\subsection{Nivel de gasto}
+
+La inflación acumulada baja a medida que sube el gasto del hogar. Fue del \dUnoAcum{} \% en el decil de menor gasto por unidad de consumo y del \dDiezAcum{} \% en el de mayor gasto, una diferencia de \brechaD{} puntos (figura~\ref{fig:decil}). Entre el primer y el quinto quintil la diferencia es de \brechaQ{} puntos.
+
+La figura~\ref{fig:decil} descompone la inflación de cada decil. En el primer decil los alimentos aportaron \dUnoCalim{} puntos y la energía de la vivienda, \dUnoCener{}; en el décimo, \dDiezCalim{} y \dDiezCener{}. Los restaurantes y el alojamiento actúan al revés: aportaron \dUnoCrest{} puntos en el primer decil y \dDiezCrest{} en el último. La diferencia nace de la composición de la cesta (figura~\ref{fig:pesos}). En el quintil de menor gasto los alimentos son el \qUnoAlim{} \% del gasto y la energía, el \qUnoEner{} \%; en el de mayor gasto, el \qCincoAlim{} \% y el \qCincoEner{} \%.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{F2_acumulada_decil_contribuciones.png}
+\caption{Inflación acumulada 2021-2025 por decil de gasto equivalente y contribución de cada componente (puntos porcentuales)}
+\label{fig:decil}
+\nota{Fuente: elaboración propia con la EPF 2024 y el IPC (INE).}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{F3_pesos_cesta_decil.png}
+\caption{Peso de cada componente en el gasto monetario por decil de gasto equivalente, 2024}
+\label{fig:pesos}
+\nota{Fuente: elaboración propia con la EPF 2024 (INE).}
+\end{figure}
+
+La brecha se concentró en 2022 (figura~\ref{fig:anual}). Ese año la inflación fue del \qUnoVeintidos{} \% en el primer quintil y del \qCincoVeintidos{} \% en el quinto. En 2023 y 2024 los alimentos siguieron subiendo más que la media y la brecha se mantuvo, aunque más pequeña. En 2025 el primer quintil tuvo un 3,5 \% y el quinto un 2,8 \%, en línea con lo que estimó \citet{esade2025} con otra definición del periodo.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{F1_inflacion_anual_quintil.png}
+\caption{Inflación media anual por quintil de gasto equivalente, 2021-2025 (\%)}
+\label{fig:anual}
+\nota{Fuente: elaboración propia con la EPF 2024 y el IPC (INE).}
+\end{figure}
+
+\subsection{Otras características del hogar}
+
+El nivel de gasto no es la característica que más separa a los hogares. El cuadro~\ref{tab:grupos} y la figura~\ref{fig:caract} muestran diferencias mayores por edad, vivienda, zona y calefacción.
+
+\textbf{Edad.} La inflación sube con la edad de la persona de referencia, del \edadMenos{} \% en los menores de 35 años al \edadSetentaycinco{} \% en los de 75 o más. En los hogares de 75 años o más los alimentos son el 29,0 \% del gasto y la energía el 8,8 \%, frente al 16,3 \% y el 4,4 \% en los de menores de 35, que gastan más en alquiler y restaurantes.
+
+\textbf{Vivienda.} Los propietarios sin hipoteca acumularon un \propSinHip{} \% y los inquilinos con alquiler de mercado, un \alquilerMercado{} \%. La diferencia se debe al alquiler: es el \pesoAlquilerMercado{} \% del gasto de los inquilinos y su índice en el IPC solo subió un \pAlquiler{} \%. Este resultado hay que leerlo con cuidado. El índice de alquiler del IPC sigue el alquiler que pagan todos los inquilinos, incluidos los que tienen contratos antiguos con subidas limitadas, y no el precio de los contratos nuevos, que subió bastante más. Además, el IPC no incluye las cuotas de las hipotecas, de modo que tampoco recoge la subida de los tipos de interés de 2022 y 2023.
+
+\textbf{Zona.} Los hogares de zonas poco pobladas acumularon un \rural{} \% y los de zonas densamente pobladas, un \urbano{} \%. En las zonas rurales pesan más los alimentos, la energía de la vivienda y los carburantes, y menos el alquiler.
+
+\textbf{Calefacción.} Los hogares que se calientan con gasóleo, el \pctGasoleo{} \% del total, tuvieron un \gasoleo{} \% de inflación acumulada y un \gasoleoVeintidos{} \% solo en 2022. Los que usan gas natural tuvieron un \gasNat{} \%, porque el índice del gas natural apenas subió (\pGasNat{} \%).
+
+\textbf{Fuente de ingresos.} Los hogares que viven sobre todo de una pensión de jubilación acumularon un \jubilacion{} \%, frente al \cuentaAjena{} \% de los que viven de un salario.
+
+\begin{table}[H]
+\centering\small
+\caption{Peso de los alimentos y la energía en la cesta e inflación por características del hogar}
+\label{tab:grupos}
+\input{tablas/T3_grupos.tex}
+\nota{Energía: electricidad, gas y otros combustibles de la vivienda. Medias de los hogares ponderadas por el factor de elevación. Fuente: elaboración propia con la EPF 2024 y el IPC (INE).}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.8\textwidth]{F4_acumulada_caracteristicas.png}
+\caption{Inflación acumulada 2021-2025 por características del hogar}
+\label{fig:caract}
+\nota{Intervalos de confianza al 95 \% con errores robustos (HC1). Fuente: elaboración propia con la EPF 2024 y el IPC (INE).}
+\end{figure}
+
+\subsection{Comunidades autónomas}
+
+Las diferencias entre comunidades autónomas son menores (figura~\ref{fig:ccaa}). La inflación acumulada va del \ccaaMinV{} \% de la \ccaaMin{} al \ccaaMaxV{} \% de Castilla y León y Castilla-La Mancha. Como el IPC que se usa es nacional, estas diferencias solo reflejan lo que compran los hogares de cada comunidad, no diferencias regionales de precios. En las dos Castillas un tercio de los hogares vive en zonas poco pobladas y casi un 30 \% se calienta con gasóleo. En Madrid y Cataluña, en cambio, uno de cada cuatro hogares paga un alquiler de mercado. Entre comunidades, la correlación de la inflación media es de $-$0,76 con la proporción de inquilinos y de 0,65 con la de hogares rurales.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.8\textwidth]{F7_ccaa.png}
+\caption{Inflación acumulada 2021-2025 por comunidad autónoma}
+\label{fig:ccaa}
+\nota{Precios nacionales del IPC aplicados a la cesta de cada hogar. No se muestran Ceuta y Melilla por su tamaño de muestra. Fuente: elaboración propia con la EPF 2024 y el IPC (INE).}
+\end{figure}
+
+\subsection{Pensiones y precios de los hogares de pensionistas}
+
+La revalorización general de las pensiones contributivas fue del 0,9 \% en 2021, más el 1,6 \% de desviación del IPC que se pagó en enero de 2022 y se consolidó; del 2,5 \% en 2022; del 8,5 \% en 2023; del 3,8 \% en 2024; y del 2,8 \% en 2025 \citep{seguridadsocial,moncloa2025}. En conjunto, la pensión de 2025 es un \revalAcum{} \% mayor que la de 2020.
+
+La inflación media de los hogares cuya principal fuente de ingresos es una pensión de jubilación fue del \pensInfl{} \% en el mismo periodo (figura~\ref{fig:pensiones}). La pensión perdió poder de compra sobre todo en 2022, cuando subió un 2,5 \% y los precios de estos hogares un 8,6 \%. La subida de 2023 recuperó buena parte, pero no todo. El \pensPctMayor{} \% de estos hogares tuvo una inflación acumulada mayor que la revalorización.
+
+Dos precisiones. Primero, la comparación usa la revalorización general; las pensiones mínimas y las no contributivas subieron más en varios de esos años. Segundo, la regresión de la sección 6 muestra que la mayor inflación de estos hogares se asocia a su edad, a que vivan más en zonas rurales, a que tengan la vivienda en propiedad y a su calefacción, y no al hecho de cobrar una pensión.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{F6_pensiones.png}
+\caption{Revalorización de las pensiones contributivas y precios de los hogares de pensionistas, 2020-2025 (índice 2020 = 100)}
+\label{fig:pensiones}
+\nota{Hogares cuya fuente principal de ingresos es una pensión de jubilación. Revalorización general de las pensiones contributivas; en 2021 incluye la desviación del IPC (1,6 \%), pagada en enero de 2022 y consolidada. Fuente: elaboración propia con la EPF 2024 y el IPC (INE) y revalorizaciones de la Seguridad Social.}
+\end{figure}
+
+%----------------------------------------------------------------------------
+\section{Modelos}
+
+\subsection{Qué características explican las diferencias}
+
+El cuadro~\ref{tab:regresion} presenta la regresión de la inflación acumulada de cada hogar. Sin controles, el primer quintil de gasto tiene \brechaQ{} puntos más de inflación que el quinto. Con todas las características, la diferencia baja a \brechaQctrl{} punto, de modo que la mitad de la brecha por nivel de gasto se debe a que los hogares de menor gasto son también, con más frecuencia, mayores, rurales y propietarios.
+
+Con los controles, los inquilinos de mercado tienen \cAlquiler{} puntos menos de inflación que los propietarios sin hipoteca; los hogares con gasóleo de calefacción, \cGasoleo{} puntos más que los de gas natural; los de zonas poco pobladas, \cRural{} puntos más que los de zonas densas; y los de 75 años o más, \cEdad{} puntos más que los de menos de 35. Los hogares cuya persona de referencia tiene estudios superiores tienen \cSuperior{} punto menos que los de estudios primarios, y los encabezados por una persona nacida en el extranjero, \cExtranjero{} puntos menos. La fuente de ingresos deja de ser relevante: el coeficiente de la pensión de jubilación es \cJubilacion{} y no es significativo.
+
+El modelo con todas las variables explica el \rdosDosPct{} \% de la varianza de la inflación entre hogares, frente al \rdosUnoPct{} \% del modelo que solo incluye el quintil de gasto. Para medir qué bloque de variables aporta más se estima el modelo quitando cada bloque. Sin la tenencia de la vivienda, el porcentaje explicado cae \impTenencia{} puntos; sin la calefacción, \impCalef{}; sin la urbanización, \impDensidad{}; y sin el quintil de gasto, solo \impQuintil{}. El resto de la varianza procede de diferencias en la composición de la cesta que estas variables no recogen.
+
+\begin{table}[H]
+\centering\small
+\caption{Regresión de la inflación acumulada 2021-2025 de cada hogar (puntos porcentuales)}
+\label{tab:regresion}
+\input{tablas/T4_regresion.tex}
+\nota{Mínimos cuadrados ponderados con el factor de elevación. Errores estándar robustos (HC1) entre paréntesis. *** $p<0{,}01$, ** $p<0{,}05$, * $p<0{,}1$. El modelo (2) incluye también el tipo de hogar, el país de nacimiento, los estudios y la comunidad autónoma; se muestran los coeficientes principales. Sin Ceuta ni Melilla.}
+\end{table}
+
+\subsection{Regresión cuantílica}
+
+El cuadro~\ref{tab:cuantilica} repite el modelo en tres puntos de la distribución. El efecto del gasóleo de calefacción y del alquiler de mercado crece hacia la parte alta de la distribución. El del primer quintil de gasto cambia más: es nulo en el percentil 10 (\rqDiez{}) y de \rqNoventa{} puntos en el percentil 90. Es decir, la brecha por nivel de gasto viene de la parte alta de la distribución. Entre los hogares de menor gasto hay más casos con una inflación muy alta, pero los que tuvieron poca inflación no se distinguen de los de mayor gasto.
+
+\begin{table}[H]
+\centering\small
+\caption{Regresión cuantílica de la inflación acumulada 2021-2025, coeficientes seleccionados}
+\label{tab:cuantilica}
+\input{tablas/T5_cuantilica.tex}
+\nota{Mismas variables que el modelo (2) del cuadro~\ref{tab:regresion}. Errores estándar con el método de densidad local (nid). *** $p<0{,}01$, ** $p<0{,}05$, * $p<0{,}1$. MCP: mínimos cuadrados ponderados.}
+\end{table}
+
+\subsection{Curvas de Engel}
+
+Las curvas de Engel explican por qué el nivel de gasto influye en la inflación (cuadro~\ref{tab:engel} y figura~\ref{fig:engel}). La elasticidad gasto de los alimentos es \elAlim{} y la de la energía de la vivienda, \elEner{}. Las dos son bienes necesarios: cuando el gasto por unidad de consumo se duplica, el peso de los alimentos baja unos 3,6 puntos y el de la energía unos 2,8 puntos. Los restaurantes y el alojamiento tienen una elasticidad de \elRest{} y los carburantes, de \elCarb{}. Por eso, cuando la inflación se concentra en alimentos y energía, como en 2022, la brecha entre hogares se amplía, y cuando sube la restauración, se reduce.
+
+\begin{table}[H]
+\centering\small
+\caption{Curvas de Engel de los principales componentes}
+\label{tab:engel}
+\input{tablas/T6_engel.tex}
+\nota{$\beta$: cambio del peso del componente, en puntos porcentuales, por cada unidad de logaritmo del gasto por unidad de consumo. Controles: logaritmo del tamaño del hogar, edad, urbanización y comunidad autónoma. Errores robustos (HC1). Elasticidad gasto: $1+\beta/\bar{w}$. *** $p<0{,}01$.}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{F8_curvas_engel.png}
+\caption{Peso de cada componente en el gasto según el gasto por unidad de consumo}
+\label{fig:engel}
+\nota{Cada punto es la media de un veintil de gasto. El primer veintil incluye hogares con un gasto registrado muy bajo y se aparta de la tendencia. Fuente: elaboración propia con la EPF 2024 (INE).}
+\end{figure}
+
+%----------------------------------------------------------------------------
+\section{Robustez}
+
+El cuadro~\ref{tab:robustez} repite las comparaciones principales con cuatro variantes del cálculo:
+\begin{enumerate}[leftmargin=*,itemsep=1pt,label=(\arabic*)]
+\setcounter{enumi}{1}
+\item Índice de Lowe con las cantidades de 2024, en lugar del índice encadenado.
+\item Cesta de la EPF de 2023. Sus productos están en la clasificación ECOICOP versión 1 y se pasan a la nueva con la tabla de correspondencias del INE.
+\item Solo los 13 grupos del IPC: cada producto se valora con el índice de su grupo.
+\item Quintiles de ingreso por unidad de consumo, con el punto medio del intervalo de ingresos mensuales del hogar, en lugar de quintiles de gasto.
+\end{enumerate}
+
+\begin{table}[H]
+\centering\small
+\caption{Inflación acumulada 2021-2025 con distintos cálculos: media y diferencias entre grupos (puntos porcentuales)}
+\label{tab:robustez}
+\input{tablas/T7_robustez.tex}
+\nota{(1) Índice encadenado con la cesta de 2024 y detalle por producto. (2) Índice de Lowe. (3) Cesta de la EPF 2023. (4) Índices de los 13 grupos del IPC. (5) Quintiles de ingreso equivalente; esta variante solo cambia la comparación por quintiles. Diferencias estimadas por mínimos cuadrados ponderados con errores robustos (HC1). *** $p<0{,}01$.}
+\end{table}
+
+Las diferencias por edad, zona, vivienda y calefacción tienen el mismo signo y un tamaño parecido con el índice de Lowe y con la cesta de 2023. La brecha entre el primer y el quinto quintil es positiva en todos los casos, pero su tamaño depende del cálculo: \robQmin{} puntos con el índice de Lowe, que da menos peso a los productos que más se encarecieron, y \robQmax{} con la cesta de 2023, cuando los alimentos y la energía pesaban más en el presupuesto de los hogares de menor gasto. Con quintiles de ingreso la brecha es algo menor que con quintiles de gasto, lo que es esperable porque el ingreso se conoce solo por intervalos.
+
+La variante (4) es la más distinta. Si solo se usan los 13 grupos del IPC, las diferencias por edad, zona y calefacción se reducen a un punto o menos y la de la vivienda cambia de signo (\robGruposAlq{} puntos para los inquilinos). Solo la brecha por nivel de gasto se mantiene, algo menor. Esto ocurre porque el alquiler, la electricidad, el gas y el gasóleo están en el mismo grupo del IPC y sus precios evolucionaron de forma muy distinta. Un cálculo con grupos atribuye a un inquilino la subida media del grupo de vivienda, que está dominada por la energía. Medir la inflación de los hogares exige trabajar con el detalle de los productos.
+
+%----------------------------------------------------------------------------
+\section{Limitaciones}
+
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item \textbf{Cesta fija.} Se usa la cesta de 2024 para todo el periodo. No recoge que los hogares cambiaran sus compras cuando subieron los precios, ni que su gasto se repartiera de otra forma al inicio del periodo. Las variantes con el índice de Lowe y con la cesta de 2023 acotan este efecto.
+\item \textbf{Precios nacionales.} Todos los hogares se enfrentan al mismo índice para cada producto. No se recogen diferencias de precios entre comunidades, entre el campo y la ciudad ni entre tipos de tienda o marcas. Si los productos más baratos subieron más, como apunta \citet{esade2025}, la inflación de los hogares de menor gasto estaría subestimada.
+\item \textbf{Alquiler e hipotecas.} El índice de alquiler del IPC sigue los contratos vigentes y no los nuevos, y el IPC no incluye las cuotas hipotecarias. Los resultados para los inquilinos y los hipotecados deben leerse como inflación en el sentido del IPC, no como cambio de su coste de vivienda.
+\item \textbf{Errores estándar.} El fichero público de la EPF no identifica los estratos ni las secciones censales de la muestra. Los errores estándar son robustos a la heterocedasticidad, pero no recogen el diseño muestral y probablemente son algo menores de lo que serían con él. Las diferencias principales son muy amplias en relación con sus errores, de modo que esto no cambia las conclusiones.
+\item \textbf{Asociaciones, no efectos causales.} Los coeficientes de la regresión describen diferencias entre hogares con distintas características, no el efecto de cambiar una característica.
+\item \textbf{Pensiones.} La comparación usa la revalorización general de las pensiones contributivas. Las pensiones mínimas y no contributivas subieron más, y los hogares de pensionistas pueden tener otros ingresos.
+\end{itemize}
+
+%----------------------------------------------------------------------------
+\section{Conclusiones}
+
+Entre 2020 y 2025 los precios de consumo subieron un 22 \%, pero la inflación de los hogares fue muy distinta: uno de cada diez acumuló menos del \pdiez{} \% y otro de cada diez, más del \pnoventa{} \%. Los hogares de menor gasto tuvieron unos dos puntos más de inflación que los de mayor gasto, sobre todo en 2022, porque los alimentos y la energía, bienes necesarios según las curvas de Engel, pesan más en su presupuesto.
+
+Las diferencias más grandes no se explican por el nivel de gasto. Los hogares mayores, los de zonas rurales y los que se calientan con gasóleo tuvieron entre tres y cinco puntos más de inflación que los jóvenes, los urbanos y los que usan gas natural. Los inquilinos tuvieron la menor inflación medida, pero porque el índice de alquiler del IPC subió poco, no porque su coste de vivienda no subiera.
+
+Para la política económica se desprenden dos conclusiones. La primera es que la revalorización de las pensiones con el IPC general no compensó del todo la inflación de los hogares de pensionistas, cuya cesta se encareció más que la media, y que actualizarlas con la inflación del año anterior supuso una pérdida importante en 2022. La segunda es que las ayudas generales a la energía o los alimentos llegan a todos los hogares por igual, mientras que la inflación se concentró en grupos concretos que se pueden identificar con la EPF: hogares mayores, rurales y con calefacción de gasóleo.
+
+\vspace{8pt}
+\textbf{Reproducibilidad.} El código en R que reproduce todas las cifras, cuadros y figuras de este informe, desde la descarga de los datos del INE hasta las tablas, acompaña a este documento.
+
+%----------------------------------------------------------------------------
+\begin{thebibliography}{99}
+\setlength{\itemsep}{2pt}
+
+\bibitem[Banco de España(2023)]{bde2023}
+Banco de España (2023). \textit{Informe de situación financiera de los hogares y las empresas. Primer semestre de 2023}. Madrid: Banco de España.
+
+\bibitem[Basso et~al.(2023)]{basso2023}
+Basso, H. S., Dimakou, O. y Pidkuyko, M. (2023). How inflation varies across Spanish households. \textit{Documentos Ocasionales}, 2307. Banco de España. https://doi.org/10.53479/29792
+
+\bibitem[EsadeEcPol(2025)]{esade2025}
+EsadeEcPol (2025). Cómo fue la inflación en 2025 para los hogares pobres y ricos en España. Blog de EsadeEcPol, Esade.
+
+\bibitem[FMI et~al.(2020)]{ilo2020}
+FMI, OIT, OCDE, Eurostat, CEPE y Banco Mundial (2020). \textit{Consumer Price Index Manual: Concepts and Methods}. Washington, DC: Fondo Monetario Internacional.
+
+\bibitem[INE(2026a)]{ineepf}
+INE (2026a). \textit{Encuesta de Presupuestos Familiares. Año 2024. Microdatos}. Madrid: Instituto Nacional de Estadística.
+
+\bibitem[INE(2026b)]{ineipc}
+INE (2026b). \textit{Índice de Precios de Consumo. Base 2025. Medias anuales por grupos, subgrupos, clases y subclases}. Madrid: Instituto Nacional de Estadística.
+
+\bibitem[Jaravel(2021)]{jaravel2021}
+Jaravel, X. (2021). Inflation inequality: Measurement, causes, and policy implications. \textit{Annual Review of Economics}, 13, 599-629.
+
+\bibitem[Kaplan y Schulhofer-Wohl(2017)]{kaplan2017}
+Kaplan, G. y Schulhofer-Wohl, S. (2017). Inflation at the household level. \textit{Journal of Monetary Economics}, 91, 19-38.
+
+\bibitem[Koenker y Bassett(1978)]{koenker1978}
+Koenker, R. y Bassett, G. (1978). Regression quantiles. \textit{Econometrica}, 46(1), 33-50.
+
+\bibitem[La Moncloa(2025)]{moncloa2025}
+La Moncloa (2025). Subida y revalorización de las pensiones 2025. Nota de prensa del Ministerio de Inclusión, Seguridad Social y Migraciones.
+
+\bibitem[Leser(1963)]{leser1963}
+Leser, C. E. V. (1963). Forms of Engel functions. \textit{Econometrica}, 31(4), 694-703.
+
+\bibitem[Prais(1959)]{prais1959}
+Prais, S. J. (1959). Whose cost of living? \textit{The Review of Economic Studies}, 26(2), 126-134.
+
+\bibitem[Seguridad Social(2026)]{seguridadsocial}
+Seguridad Social (2026). \textit{Pensiones contributivas en vigor. Notas sobre la revalorización}. Madrid: Ministerio de Inclusión, Seguridad Social y Migraciones.
+
+\bibitem[Working(1943)]{working1943}
+Working, H. (1943). Statistical laws of family expenditure. \textit{Journal of the American Statistical Association}, 38(221), 43-56.
+
+\end{thebibliography}
+
+\end{document}

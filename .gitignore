@@ -1,0 +1,27 @@
+# Generated data: rebuilt by the scripts
+datos_procesados/
+resultados/log_*.txt
+
+# EPF microdata and INE correspondence table: downloaded by codigo/00_descargar_datos.R
+datos_originales/epf*/
+datos_originales/*.xlsx
+*.zip
+*.tab
+
+# LaTeX build files
+informe/build/
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini

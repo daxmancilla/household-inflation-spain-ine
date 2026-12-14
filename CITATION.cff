@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "Household inflation in Spain, 2021-2025: who faced the largest price increases?"
+abstract: >-
+  R code and report computing the cumulative inflation of each household in
+  Spain's 2024 Household Budget Survey (EPF) with IPC indices by product,
+  2021-2025: household-specific price indices, decomposition by component,
+  validation against the official IPC, weighted and quantile regressions,
+  Working-Leser Engel curves, a comparison with pension indexation and
+  robustness checks.
+authors:
+  - family-names: "Mancilla Paucar"
+    given-names: "Dax Kevin"
+    orcid: "https://orcid.org/0009-0005-2070-996X"
+repository-code: "https://github.com/daxmancilla/household-inflation-spain-ine"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-14"
+keywords:
+  - household inflation
+  - price indices
+  - inflation inequality
+  - Household Budget Survey
+  - Engel curves
+  - quantile regression
+  - INE
+  - Spain
+  - R

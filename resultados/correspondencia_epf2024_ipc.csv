@@ -1,0 +1,383 @@
+cod_epf,nombre_epf,cod_ipc,nivel_ipc,nombre_ipc,peso_por_mil
+01111,Cereales,01111,subclase,Cereales,1.085
+01112,Harinas de cereales,01112,subclase,Harina de cereales,0.335
+01113,Pan,01113,subclase,Pan y productos de panadería,10.501
+01114,Otros productos de panadería,01113,subclase,Pan y productos de panadería,11.055
+01115,Cereales de desayuno,01114,subclase,Cereales de desayuno,0.883
+01116,Pastas alimenticias y cuscús,01115,subclase,"Macarrones, tallarines, cuscús y pastas alimenticias similares",1.613
+01119,"Otros productos elaborados con cereales, no recogidos anteriormente",01119,subclase,Otros productos a base de cereales y de grano molidos,1.691
+01121,Carne de bovino,01122,subclase,"Carne, fresca, refrigerada o congelada",6.882
+01122,Carne de porcino,01122,subclase,"Carne, fresca, refrigerada o congelada",6.573
+01123,Carne de ovino y caprino,01122,subclase,"Carne, fresca, refrigerada o congelada",1.114
+01124,Carne de ave,01122,subclase,"Carne, fresca, refrigerada o congelada",9.187
+01125,Otras carnes,01122,subclase,"Carne, fresca, refrigerada o congelada",0.395
+01126,"Charcutería y carne seca, salada o ahumada",01123,subclase,"Carne, seca, salada, en salmuera o ahumada",16.2
+01127,Despojos y menudillos,01124,subclase,Despojos comestibles,0.721
+01128,Animales terrestres vivos con fines alimenticios,0112,clase,Carne,1.018
+01129,Carnes procesadas y otras preparaciones a base de carne,01125,subclase,Preparados de carne y despojos,3.094
+01131,Pescados frescos o refrigerados,01131,subclase,"Pescado,  fresco, refrigerado o congelado",7.975
+01132,Pescados congelados,01131,subclase,"Pescado,  fresco, refrigerado o congelado",2.015
+01133,"Pescados secos, salados, en salmuera o ahumados",01132,subclase,"Pescado, seco, salado, en salmuera o ahumado",1.386
+01134,Preparados de pescado,01133,subclase,Preparados de pescado,4.304
+01135,Mariscos frescos o refrigerados,01134,subclase,"Marisco, vivo, fresco, refrigerado o congelado",2.17
+01136,Mariscos congelados,01134,subclase,"Marisco, vivo, fresco, refrigerado o congelado",1.368
+01137,"Mariscos secos, salados, en salmuera o ahumados",0113,clase,Pescado y marisco,0.007
+01138,Preparados de marisco,01136,subclase,Preparados de marisco,2.091
+01141,Leche entera de origen animal,01141,subclase,Leche entera,2.454
+01142,Leche desnatada y semidesnatada de origen animal,01142,subclase,Leche desnatada y semidesnatada,3.503
+01143,Leche conservada de origen animal y nata,01143,subclase,Otra leche y nata,0.569
+01144,Bebidas y leches vegetales,01144,subclase,Bebida vegetal,0.743
+01145,Queso y requesón de origen animal y no animal,01145,subclase,Queso,8.579
+01146,Yogures y leches fermentadas de origen animal y no animal,01146,subclase,Yogur y productos similares,4.741
+01147,Postres y bebidas a base de leche de origen animal y no animal,01147,subclase,Postres y bebidas a base de leche,1.548
+01148,Huevos,01148,subclase,Huevos,2.883
+01149,Proteínas y otros productos lácteos,0114,clase,"Leche, otros productos lácteos y huevos",0.5
+01151,Aceite de oliva,01151,subclase,Aceites vegetales,5.213
+01152,Otros aceites comestibles,01151,subclase,Aceites vegetales,0.638
+01153,Margarinas,0115,clase,Aceites y grasas,0.237
+01154,Mantequilla de origen animal,01152,subclase,Mantequilla y otros aceites y grasas derivados de la leche,0.436
+01159,Otras grasas animales comestibles,0115,clase,Aceites y grasas,0.016
+01161,Cítricos (frescos o refrigerados),01162,subclase,Cítricos frescos,2.812
+01162,Plátanos (frescos o refrigerados),01161,subclase,"Frutas tropicales, dátiles e higos",2.237
+01163,Manzanas (frescas o refrigeradas),01163,subclase,"Frutas de hueso y frutas de pepita, frescas",1.397
+01164,Peras (frescas o refrigeradas),01163,subclase,"Frutas de hueso y frutas de pepita, frescas",0.62
+01165,Otras frutas con hueso (frescas o refrigeradas),01163,subclase,"Frutas de hueso y frutas de pepita, frescas",1.695
+01166,"Aguacate, mango y otras frutas tropicales (frescas o refrigeradas)",01161,subclase,"Frutas tropicales, dátiles e higos",1.831
+01167,Fresas y otros frutos rojos (frescas o refrigerados),01164,subclase,Bayas frescas,1.478
+01168,Otras frutas (frescas o refrigeradas),01165,subclase,Otras frutas frescas,3.208
+01169,Frutas congeladas,0116,clase,Frutas y frutos de cáscara,0.068
+0116C,Frutas secas y deshidratadas,01169,subclase,"Frutas y frutos secos procesados (en conserva, tostados, molidos, etc.)",0.223
+0116D,Frutos secos naturales,01168,subclase,"Frutos secos naturales, con o sin cáscara",2.529
+0116E,Otras preparaciones de frutas y frutos secos,01169,subclase,"Frutas y frutos secos procesados (en conserva, tostados, molidos, etc.)",1.171
+01171,Hortalizas de hoja o de tallo (frescas o refrigeradas),01171,subclase,"Hortalizas de hoja o de tallo, frescas o refrigeradas",1.767
+01172,Bolsas de mezcla de lechugas (frescas o refrigeradas),01171,subclase,"Hortalizas de hoja o de tallo, frescas o refrigeradas",0.518
+01173,Coles (frescas o refrigeradas),01171,subclase,"Hortalizas de hoja o de tallo, frescas o refrigeradas",0.651
+01174,Hortalizas cultivadas por su fruto (frescas o refrigeradas),01172,subclase,"Hortalizas cultivadas por su fruto, frescas o refrigeradas",4.52
+01175,Leguminosas verdes (frescas o refrigeradas),01173,subclase,"Legumbres verdes, frescas o refrigeradas",0.689
+01176,Hortalizas con raíz o bulbo y setas (frescas o refrigeradas),01174,subclase,"Otras hortalizas, frescas o refrigeradas",3.13
+01177,Patatas y otros tubérculos,01175,subclase,Patatas y otros tubérculos,2.996
+01178,Legumbres,01176,subclase,Legumbres secas,0.679
+01179,Otras hortalizas y tubérculos secos o deshidratados,0117,clase,"Hortalizas, legumbres y patatas",0.082
+0117B,Hortalizas y tubérculos congelados,01178,subclase,"Hortalizas y tubérculos, congelados",0.824
+0117C,Aceitunas,01179,subclase,"Hortalizas, tubérculos y legumbres, molidos y en otras preparaciones",1.209
+0117D,Legumbres y hortalizas procesadas y otras preparaciones a base de legumbres y hortalizas,01179,subclase,"Hortalizas, tubérculos y legumbres, molidos y en otras preparaciones",4.915
+01181,Azúcar (de caña y remolacha),01181,subclase,Azúcar de caña y azúcar de remolacha,0.444
+01182,Edulcorantes y otros sustitutivos del azúcar,0118,clase,"Azúcar, confitería y postres",0.116
+01183,"Confitura, mermelada y miel",01183,subclase,"Confituras, mermeladas, jaleas, purés y pastas de frutas, y miel",0.905
+01184,Cremas y mantequillas de frutos secos,0118,clase,"Azúcar, confitería y postres",0.096
+01185,"Chocolate, cacao y productos a base de cacao",01185,subclase,"Chocolate, cacao y productos alimenticios a base de cacao",3.411
+01186,Helados y hielo,01186,subclase,"Hielo, helados y sorbetes",1.809
+01189,Otros productos de confitería,01189,subclase,Otros productos de confitería y postres n.c.o.p.,2.049
+01191,Comidas preparadas,01191,subclase,Alimentos preparados,8.177
+01192,Alimentos para bebé,01192,subclase,Alimentos para bebé,0.764
+01193,"Sal, condimentos y salsas",01193,subclase,"Sal, condimentos y salsas",2.577
+01194,"Especias, hierbas culinarias y semillas",01194,subclase,"Especias, hierbas culinarias y semillas",0.723
+01199,Otros productos alimenticios no declarados anteriormente,01199,subclase,Otros productos alimenticios n.c.o.p.,0.634
+01210,Zumos de frutas y/o vegetales sin leche añadida,0121,clase,Zumos de frutas y hortalizas,1.403
+01221,"Café, no en cápsulas y sustitutivos del café",0122,clase,Café y sucedáneos de café,2.035
+01222,Café en cápsulas,0122,clase,Café y sucedáneos de café,1.332
+01230,Té e infusiones,0123,clase,Té y otros productos vegetales para infusiones,0.687
+01240,Bebidas de cacao y chocolate a la taza,012,subgrupo,Bebidas no alcohólicas,0.273
+01250,Agua mineral,0125,clase,Agua,2.935
+01260,Bebidas refrescantes con o sin gas,0126,clase,Refrescos,3.531
+01290,Otras bebidas no alcohólicas,0129,clase,Otras bebidas no alcohólicas,0.66
+01300,Servicios de transformación de productos primarios para alimentos y bebidas no alcohólicas,01,grupo,Alimentos y bebidas no alcohólicas,0.007
+02110,Espirituosos y licores,0211,clase,Bebidas espirituosas y licores,0.967
+02121,Vinos de uva,0212,clase,Vino,3.412
+02122,Vinos de otras frutas,0212,clase,Vino,0.095
+02131,Cerveza con alcohol,0213,clase,Cerveza,3.249
+02132,Cerveza baja en alcohol o sin alcohol,0213,clase,Cerveza,0.381
+02190,Otras bebidas alcohólicas,021,subgrupo,Bebidas alcohólicas,0.274
+02200,Servicios de producción de bebidas alcohólicas,02,grupo,Bebidas alcohólicas y tabaco,0.001
+02301,Cigarrillos,02301,subclase,Cigarrillos,7.509
+02302,Puros y pequeños cigarros,02302,subclase,Cigarros puros,0.084
+02309,Otros tabacos,02309,subclase,Otros productos del tabaco,0.86
+02400,Narcóticos,02,grupo,Bebidas alcohólicas y tabaco,0
+03110,Telas,031,subgrupo,Vestido,0.165
+03121,Prendas de vestir para hombre confeccionadas o hechas a medida,03121,subclase,Prendas de vestir para hombre o niño,13.583
+03122,Prendas de vestir para niños (de 3 a 13 años) confeccionadas o hechas a medida,03121,subclase,Prendas de vestir para hombre o niño,2.763
+03123,Prendas de vestir para mujer confeccionadas o hechas a medida,03122,subclase,Prendas de vestir para mujer o niña,18.901
+03124,Prendas de vestir para niñas (de 3 a 13 años) confeccionadas o hechas a medida,03122,subclase,Prendas de vestir para mujer o niña,2.109
+03125,Prendas de vestir para bebés (hasta 2 años) confeccionadas o hechas a medida,03123,subclase,Prendas de vestir para bebés (menores de 2 años),1.212
+03126,Uniformes escolares,0312,clase,Prendas de vestir,0.37
+03131,Complementos y accesorios de prendas de vestir,031,subgrupo,Vestido,0.401
+03132,Artículos de mercería,031,subgrupo,Vestido,0.269
+03141,Limpieza de ropa,031,subgrupo,Vestido,0.198
+03142,"Reparación, confección y alquiler de ropa",031,subgrupo,Vestido,0.114
+03211,Calzado de hombre,03211,subclase,Calzado para hombre,5.923
+03212,Calzado de niños (de 3 a 13 años),03213,subclase,Calzado para bebés y para niños y niñas,1.18
+03213,Calzado de mujer,03212,subclase,Calzado para mujer,5.883
+03214,Calzado de niñas (de 3 a 13 años),03213,subclase,Calzado para bebés y para niños y niñas,0.669
+03215,Calzado de bebés (hasta 2 años),03213,subclase,Calzado para bebés y para niños y niñas,0.143
+03220,"Limpieza, reparación y alquiler de calzado",032,subgrupo,Calzado,0.051
+04110,Alquileres reales (vivienda principal),0411,clase,Alquiler de vivienda principal,47.875
+04121,Alquileres reales (otras viviendas no vacacionales ni por motivos de enseñanza),04121,subclase,Alquiler de vivienda secundaria,1.066
+04122,Alquileres reales (otras viviendas por motivos de enseñanza),04121,subclase,Alquiler de vivienda secundaria,1.63
+04123,Alquileres de garaje (vivienda principal),04122,subclase,Alquiler de garaje y otros alquileres,2.654
+04124,Alquileres de garaje (otras viviendas),04122,subclase,Alquiler de garaje y otros alquileres,0.03
+04125,Alquiler de trasteros (vivienda principal),04122,subclase,Alquiler de garaje y otros alquileres,0.146
+04126,Alquiler de trasteros (otras viviendas),04122,subclase,Alquiler de garaje y otros alquileres,0.011
+04210,Alquileres imputados a la vivienda principal en propiedad,04,grupo,"Vivienda, agua, electricidad, gas y otros combustibles",0
+04221,Alquileres imputados a otras viviendas a disposición del hogar en propiedad,04,grupo,"Vivienda, agua, electricidad, gas y otros combustibles",0
+04222,"Alquileres imputados a la vivienda principal, cedida gratuita o semigratuitamente",04,grupo,"Vivienda, agua, electricidad, gas y otros combustibles",0
+04223,"Alquileres imputados a otras viviendas a disposición del hogar, cedidas gratuita o semigratuitamente",04,grupo,"Vivienda, agua, electricidad, gas y otros combustibles",0
+04311,Materiales para el mantenimiento y reparación de la vivienda cuando la reparación la hace el propio hogar,0431,clase,Materiales para mantenimiento y reparación de la vivienda,4.965
+04312,Equipos de seguridad,0431,clase,Materiales para mantenimiento y reparación de la vivienda,0.097
+04321,Servicios de mantenimiento y reparaciones corrientes de la vivienda,0432,clase,"Servicios para mantenimiento, reparación y seguridad de la vivienda",1.794
+04322,"Servicios de seguridad (vivienda principal, garajes y trasteros ligados a la vivienda principal)",0432,clase,"Servicios para mantenimiento, reparación y seguridad de la vivienda",1.26
+04323,"Servicios de seguridad (otras viviendas, garajes y trasteros no ligados a la vivienda principal, etc)",0432,clase,"Servicios para mantenimiento, reparación y seguridad de la vivienda",0.129
+04330,Consumo intermedio,043,subgrupo,"Mantenimiento, reparación y seguridad de la vivienda",0
+04340,Inversión,043,subgrupo,"Mantenimiento, reparación y seguridad de la vivienda",0
+04411,"Suministro de agua (vivienda principal, garajes y trasteros ligados a la vivienda principal)",0441,clase,Suministro de agua,8.074
+04412,"Suministro de agua (otras viviendas, garajes y trasteros no ligados a la vivienda principal, etc)",0441,clase,Suministro de agua,0.656
+04421,"Servicio de recogida de basura (vivienda principal, garajes y trasteros ligados a la vivienda principal)",0442,clase,Recogida de basuras,1.476
+04422,"Servicio de recogida de basura (otras viviendas, garajes y trasteros no ligados a la vivienda principal, etc)",0442,clase,Recogida de basuras,0.161
+04431,"Servicio de saneamiento (vivienda principal, garajes y trasteros ligados a la vivienda principal)",0443,clase,Saneamiento,1.924
+04432,"Servicio de saneamiento (otras viviendas, garajes y trasteros no ligados a la vivienda principal, etc)",0443,clase,Saneamiento,0.146
+04433,"Servicios de vaciado y limpieza de pozos negros y fosas sépticas (vivienda principal, garajes y trasteros ligados a la vivienda principal)",0443,clase,Saneamiento,0.025
+04434,"Servicios de vaciado y limpieza de pozos negros y fosas sépticas (otras viviendas, garajes y trasteros no ligados a la vivienda principal, etc.)",0443,clase,Saneamiento,0
+04439,Otros servicios de saneamiento,0443,clase,Saneamiento,0
+04441,Gastos comunitarios y otros servicios relativos a la comunidad de la vivienda (vivienda principal; garajes y trasteros ligados a la vivienda principal),0444,clase,Otros servicios relacionados con la vivienda,19.865
+04442,"Gastos comunitarios y otros servicios relativos a la comunidad de la vivienda (otras viviendas; garajes y trasteros no ligados a la vivienda principal, etc.)",0444,clase,Otros servicios relacionados con la vivienda,1.831
+04448,Otros servicios relativos a la vivienda principal (garajes y trasteros ligados a la vivienda principal),0444,clase,Otros servicios relacionados con la vivienda,0.13
+04449,"Otros servicios relativos a otras viviendas (garajes y trasteros no ligados a la vivienda principal, etc.)",0444,clase,Otros servicios relacionados con la vivienda,0.006
+04511,"Electricidad (vivienda principal, garajes y trasteros ligados a la vivienda principal)",0451,clase,Electricidad,27.481
+04512,"Electricidad (otras viviendas, garajes y trasteros no ligados a la vivienda principal, etc)",0451,clase,Electricidad,1.916
+04521,Gas ciudad y natural (vivienda principal),04521,subclase,Gas natural,8.304
+04522,Gas ciudad y natural (otras viviendas),04521,subclase,Gas natural,0.262
+04523,Gas licuado (vivienda principal),04522,subclase,Hidrocarburos licuados,1.599
+04524,Gas licuado (otras viviendas),04522,subclase,Hidrocarburos licuados,0.035
+04531,Combustibles líquidos (vivienda principal),0453,clase,Combustibles líquidos,3.234
+04532,Combustibles líquidos (otras viviendas),0453,clase,Combustibles líquidos,0.25
+04541,Carbón y turba (vivienda principal),045,subgrupo,"Electricidad, gas y otros combustibles",0.049
+04542,Carbón y turba (otras viviendas),045,subgrupo,"Electricidad, gas y otros combustibles",0.001
+04543,"Combustibles sólidos a base de madera (leña, pellets…) (vivienda principal)",045,subgrupo,"Electricidad, gas y otros combustibles",0.493
+04544,"Combustibles sólidos a base de madera (leña, pellets…) (otras viviendas)",045,subgrupo,"Electricidad, gas y otros combustibles",0.041
+04545,Carbón vegetal (vivienda principal),045,subgrupo,"Electricidad, gas y otros combustibles",0.003
+04546,Carbón vegetal (otras viviendas),045,subgrupo,"Electricidad, gas y otros combustibles",0
+04548,Otros combustibles sólidos (vivienda principal),045,subgrupo,"Electricidad, gas y otros combustibles",0.003
+04549,Otros combustibles sólidos (otras viviendas),045,subgrupo,"Electricidad, gas y otros combustibles",0.001
+05111,Muebles para el hogar,05111,subclase,Muebles para el hogar,7.53
+05112,Muebles de jardín y camping,05111,subclase,Muebles para el hogar,0.449
+05113,Lámparas,05113,subclase,Equipos de iluminación,0.262
+05114,Alfombras y otros artículos de decoración para el hogar,05114,subclase,"Accesorios, alfombras y esteras",0.331
+05120,"Reparación y alquiler de muebles, alfombras y artículos de amueblamiento",051,subgrupo,"Muebles, accesorios y alfombras",0.042
+05211,Cortinas y tapicerías,05211,subclase,Tapicerías y cortinas,1.406
+05212,Ropa de cama,05212,subclase,Ropa de cama y artículos de cama,2.162
+05213,Mantelerías y ropa de cocina y baño,05213,subclase,Ropa de mesa y de baño,0.473
+05219,Otros artículos textiles para el hogar,0521,clase,Artículos textiles para el hogar,0.39
+05220,"Reparación, alquiler y confección de textiles del hogar",052,subgrupo,Artículos textiles para el hogar,0.034
+05311,"Frigoríficos, congeladores y frigoríficos congeladores",05311,subclase,Grandes electrodomésticos de cocina,1.451
+05312,Lavavajillas,05311,subclase,Grandes electrodomésticos de cocina,0.417
+05313,"Cocinas, hornos, microondas y campanas extractoras",05311,subclase,Grandes electrodomésticos de cocina,0.71
+05314,"Lavadoras, secadoras y máquinas planchadoras",05312,subclase,"Lavadoras, secadoras y máquinas planchadoras",1.412
+05315,Aparatos de aire acondicionado y calentadores,05313,subclase,Calefactores y acondicionadores de aire,1.958
+05316,Aparatos de limpieza,05314,subclase,Aparatos de limpieza,0.402
+05319,Otros grandes aparatos del hogar,0531,clase,Grandes aparatos domésticos eléctricos y otros,0.065
+05321,Aparatos para el procesamiento de alimentos,05321,subclase,Pequeños electrodomésticos para cocinar y procesar alimentos,0.62
+05322,"Cafeteras, teteras y otros aparatos para la preparación de bebidas",05322,subclase,Pequeños electrodomésticos para preparar bebidas,0.197
+05329,Otros pequeños electrodomésticos,0532,clase,Pequeños electrodomésticos,0.09
+05330,Reparación y alquiler de todos los aparatos del hogar,0533,clase,"Reparación, instalación y alquiler de aparatos domésticos",0.13
+05401,"Cristalería, vajilla, vidrio, cerámica y porcelana",05401,subclase,"Cristalería, vajilla, vidrio, cerámica y porcelana",0.444
+05402,Cuberterías,05401,subclase,"Cristalería, vajilla, vidrio, cerámica y porcelana",0.159
+05403,Utensilios de cocina y menaje y otros artículos para el hogar no eléctricos,05403,subclase,Utensilios y artículos de cocina,1.705
+05404,"Reparación de cristalería, vajilla, cubertería y otros utensilios del hogar no eléctricos",0540,clase,"Cristalería, vajilla y utensilios para el hogar",0.009
+05510,Herramientas eléctricas y accesorios,055,subgrupo,Herramientas y equipos para el hogar y el jardín,0.299
+05521,Herramientas y accesorios no eléctricos,05521,subclase,Herramientas sin motor,0.623
+05522,Accesorios de ferretería,05522,subclase,Accesorios de ferretería,1.323
+05530,"Reparación, leasing y alquiler de herramientas (eléctricas y no eléctricas)",055,subgrupo,Herramientas y equipos para el hogar y el jardín,0.008
+05611,Productos de limpieza y mantenimiento del hogar,05611,subclase,Productos de limpieza y mantenimiento para el hogar,7.574
+05612,Utensilios para la limpieza del hogar,05619,subclase,Otros bienes no duraderos para el hogar,1.376
+05619,Otros bienes no duraderos para el hogar,05619,subclase,Otros bienes no duraderos para el hogar,3.458
+05621,Servicio doméstico (excluidos pagos a la seguridad social),0562,clase,Servicios domésticos y otros servicios para el hogar,9.182
+05622,Pagos a la seguridad social del servicio doméstico,0562,clase,Servicios domésticos y otros servicios para el hogar,1.055
+05623,Servicio de lavandería y tintorería,0562,clase,Servicios domésticos y otros servicios para el hogar,0.259
+05629,Otros servicios domésticos y para el hogar,0562,clase,Servicios domésticos y otros servicios para el hogar,0.041
+06111,Productos farmacéuticos,0611,clase,Medicamentos,10.538
+06112,Hierbas medicinales y productos homeopáticos,0611,clase,Medicamentos,0.548
+06121,Productos de diagnóstico médico,0612,clase,Productos médicos,0.101
+06122,Anticonceptivos no hormonales,06122,subclase,Dispositivos de prevención y protección,0.046
+06123,Productos sanitarios para la prevención y rehabilitación,06122,subclase,Dispositivos de prevención y protección,0.2
+06129,Otros productos sanitarios para uso personal,0612,clase,Productos médicos,0.319
+06131,Gafas graduadas y otros artículos de apoyo a la visión,06131,subclase,Productos de apoyo para la visión,3.717
+06132,Audífonos y otros artículos de apoyo a la audición,06132,subclase,Productos de apoyo para la audición y la comunicación,1.108
+06133,Pañales y empapadores de adultos,0613,clase,Productos de apoyo,0.086
+06139,Aparatos y material terapéutico de apoyo a la vida diaria,0613,clase,Productos de apoyo,0.267
+06140,Reparación y alquiler de aparatos y material terapéuticos,061,subgrupo,Medicamentos y productos sanitarios,0.019
+06211,Servicios de vacunación,062,subgrupo,Servicios de cuidados ambulatorios,0
+06219,Otros servicios preventivos,062,subgrupo,Servicios de cuidados ambulatorios,0.014
+06221,Servicios dentales preventivos,0622,clase,Servicios dentales ambulatorios,2.861
+06222,Servicios dentales básicos,0622,clase,Servicios dentales ambulatorios,9.012
+06223,Servicios dentales especiales,0622,clase,Servicios dentales ambulatorios,11.796
+06231,"Servicios paramédicos ambulatorios (fisios, psicólogos, logopedas, etc.)",0623,clase,Otros servicios de cuidados ambulatorios,7.491
+06232,"Servicios médicos ambulatorios (pediatra, médico general o especialista, etc.)",0623,clase,Otros servicios de cuidados ambulatorios,1.618
+06233,"Servicios médicos curativos o de rehabilitación sin pernoctación (estéticos, cirugía ocular, otras cirugías, etc.)",0623,clase,Otros servicios de cuidados ambulatorios,1.159
+06310,"Servicios hospitalarios curativos o de rehabilitación con pernoctación (estéticos, cirugía ocular, maxilofacial, otras cirugías con pernoctación, centros de desintoxicación de alcohol y drogas, centros para trastornos de nutrición y otros servicios médicos y de rehabilitación para pacientes hospitalizados)",0631,clase,Servicios de asistencia curativa y de rehabilitación hospitalarios,0.608
+06320,Servicios hospitalarios para enfermedades crónicas,063,subgrupo,Servicios de cuidados hospitalarios,0.075
+06410,Servicios de análisis clínicos y pruebas diagnósticas,06,grupo,Sanidad,0.354
+06420,Servicios de transportes de personas enfermas,06,grupo,Sanidad,0
+07111,Automóviles nuevos,07111,subclase,Automóviles nuevos,27.7
+07112,Automóviles de segunda mano,07112,subclase,Automóviles de segunda mano,16.879
+07120,Motocicletas,0712,clase,Motocicletas,2.436
+07130,Bicicletas,0713,clase,Bicicletas,0.559
+07211,Neumáticos,07211,subclase,Neumáticos,4.097
+07212,Piezas de repuesto de vehículos personales,07212,subclase,Piezas para vehículos personales,1.568
+07213,Accesorios de vehículos personales,0721,clase,Piezas y accesorios para vehículos personales,0.554
+07221,Gasóleo,07221,subclase,Gasóleo,21.165
+07222,Gasolina,07222,subclase,Gasolina,24.791
+07223,Otros carburantes para vehículos personales,0722,clase,Combustibles y lubricantes para vehículos personales,0.143
+07224,"Lubricantes, anticongelantes, etc.",0722,clase,Combustibles y lubricantes para vehículos personales,0.167
+07230,Mantenimiento y reparaciones de vehículos personales en talleres,0723,clase,Mantenimiento y reparación de vehículos personales,25.396
+07241,Alquileres de garajes independientes del alojamiento,07241,subclase,Servicios de aparcamiento,0.132
+07242,Aparcamientos públicos y parquímetros,07241,subclase,Servicios de aparcamiento,1.056
+07243,Servicios de peaje de vehículos personales,07242,subclase,Peajes,0.545
+07244,Autoescuela y gastos relacionados con el carnet de conducir,07243,subclase,"Autoescuelas, exámenes de conducción, permisos de conducción e inspecciones técnicas",1.277
+07245,Inspección técnica de vehículos,07243,subclase,"Autoescuelas, exámenes de conducción, permisos de conducción e inspecciones técnicas",1.708
+07246,"Alquiler de vehículos sin conductor, renting o leasing",0724,clase,Otros servicios relacionados con vehículos personales,2.378
+07311,Tren de largo recorrido (distancias superiores a 50 km),07311,subclase,Transporte de pasajeros por tren,0.864
+07312,Tren de cercanías,07311,subclase,Transporte de pasajeros por tren,0.156
+07313,Metro y tranvía,07312,subclase,Transporte de pasajeros por metro y tranvía,0.36
+07321,Autobús urbano no escolar,07321,subclase,Transporte de pasajeros por autobús y autocar,0.86
+07322,Autobús y autocar interurbano no escolar,07321,subclase,Transporte de pasajeros por autobús y autocar,0.688
+07323,Taxi y coche de alquiler con conductor,07322,subclase,Transporte de pasajeros por taxi o vehículo alquilado con conductor,1.61
+07324,Transporte escolar,07323,subclase,Transporte de pasajeros en rutas escolares,0.142
+07331,Vuelos nacionales,07331,subclase,"Transporte de pasajeros por vía aérea, nacional",1.826
+07332,Vuelos internacionales,07332,subclase,"Transporte de pasajeros por vía aérea, internacional",4.809
+07340,Transporte de pasajeros por mar y por vías navegables interiores,0734,clase,Transporte de pasajeros por mar y por vías navegables interiores,0.408
+07350,Transporte combinado de pasajeros,0735,clase,Transporte combinado de pasajeros,1.214
+07361,"Funicular, teleférico y telesilla",073,subgrupo,Servicios de transporte de pasajeros,0.006
+07369,Otros servicios de transporte,073,subgrupo,Servicios de transporte de pasajeros,0.007
+07411,Servicios postales de cartas,07,grupo,Transporte,0.06
+07412,Costes de envío de paquetes,07,grupo,Transporte,0.137
+07491,Servicios de mudanza y guardamuebles,07,grupo,Transporte,0.063
+07492,Costes de envío de productos adquiridos,07,grupo,Transporte,0.14
+08110,Equipos de teléfono fijo,081,subgrupo,Equipos de información y comunicaciones,0.006
+08120,Equipos de teléfono móvil,0812,clase,Equipos de telefonía móvil,4.056
+08131,Ordenadores personales y tablets,0813,clase,Equipos de procesamiento de información,2.524
+08132,Calculadoras y accesorios para equipos de procesamiento de la información,0813,clase,Equipos de procesamiento de información,0.124
+08140,"Equipos para la recepción, grabación y reproducción de sonido e imagen",0814,clase,"Equipo para la recepción, grabación y reproducción de sonido e imagen",2.038
+08150,Usb y otros soportes no grabados,081,subgrupo,Equipos de información y comunicaciones,0.2
+08191,"Smartwatches, libros electrónicos y otros equipos de información y comunicaciones",0819,clase,Otros equipos y accesorios de información y comunicaciones,0.881
+08192,Otros accesorios de información y comunicación,0819,clase,Otros equipos y accesorios de información y comunicaciones,0.121
+08200,Software,08,grupo,Información y comunicaciones,0.218
+08310,Servicios de teléfonos fijos,0831,clase,Servicios de comunicación fija,0.254
+08320,Servicios de teléfonos móviles,0832,clase,Servicios de comunicación móvil,2.875
+08330,Servicios relacionados con internet,083,subgrupo,Servicios de información y comunicaciones,1.016
+08340,Servicios integrados de telecomunicaciones,0834,clase,Servicios de telecomunicaciones agrupados,25.168
+08350,Reparación y alquiler de equipos de comunicación y telecomunicaciones,083,subgrupo,Servicios de información y comunicaciones,0.063
+08391,Suscripción de contenidos audiovisuales y servicios de streaming,0839,clase,Otros servicios de información y comunicaciones,1.826
+08392,Alquiler de contenidos audiovisuales,0839,clase,Otros servicios de información y comunicaciones,0.02
+08399,Otros servicios de información y comunicación,0839,clase,Otros servicios de información y comunicaciones,0.011
+09111,Cámaras y otros equipos fotográficos y cinematográficos,09,grupo,"Actividades recreativas, deporte y cultura",0.122
+09112,Accesorios para equipos fotográficos y cinematográficos,09,grupo,"Actividades recreativas, deporte y cultura",0.019
+09113,Instrumentos ópticos,09,grupo,"Actividades recreativas, deporte y cultura",0.013
+09120,Grandes equipos para el ocio,09,grupo,"Actividades recreativas, deporte y cultura",0.747
+09211,Videojuegos y consolas,09211,subclase,"Ordenadores de videojuegos, consolas, aplicaciones y programas informáticos de videojuegos",1.102
+09212,"Otros juegos, juguetes y pasatiempos",09212,subclase,"Otros juegos, juguetes y artículos relacionados con las aficiones",2.952
+09213,Artículos de fiesta,09212,subclase,"Otros juegos, juguetes y artículos relacionados con las aficiones",0.402
+09221,Equipos y accesorios para el deporte,0922,clase,"Equipos para deporte, acampada y ocio al aire libre",2.244
+09222,Equipos para acampada y ocio al aire libre,0922,clase,"Equipos para deporte, acampada y ocio al aire libre",0.176
+09311,Productos de jardinería,0931,clase,"Productos de jardinería, plantas y flores",0.422
+09312,Plantas y flores,0931,clase,"Productos de jardinería, plantas y flores",1.442
+09321,Compra de mascotas,0932,clase,Mascotas y productos para mascotas,0.06
+09322,Artículos relativos a mascotas,0932,clase,Mascotas y productos para mascotas,5.713
+09410,Reparación y alquiler de equipos fotográficos e instrumentos ópticos,094,subgrupo,Servicios para fines recreativos,0.001
+09421,"Alquiler, mantenimiento y reparación de furgonetas, cámpers y caravanas",094,subgrupo,Servicios para fines recreativos,0.072
+09422,"Alquiler, mantenimiento y reparación de otros bienes duraderos para el ocio y la cultura",094,subgrupo,Servicios para fines recreativos,0.024
+09431,Alquiler y suscripción de juegos online,094,subgrupo,Servicios para fines recreativos,0.197
+09432,"Alquiler y reparación de juegos, juguetes y pasatiempos",094,subgrupo,Servicios para fines recreativos,0
+09440,"Alquiler y reparación de equipos para el deporte, acampada y ocio al aire libre",094,subgrupo,Servicios para fines recreativos,0.194
+09450,Servicios veterinarios y otro tipo de servicios para mascotas,0945,clase,Servicios veterinarios y otros servicios para mascotas,5.27
+09461,Servicios recreativos y de ocio,0946,clase,Servicios para fines recreativos y deportivos,1.039
+09462,Participación en eventos deportivos,09462,subclase,Servicios relacionados con la práctica de deportes,8.961
+09463,Asistencia a eventos deportivos,09463,subclase,Servicios relacionados con la asistencia a acontecimientos deportivos,0.832
+09470,Juegos de azar,0947,clase,Juegos de azar,4.269
+09510,Instrumentos musicales,09,grupo,"Actividades recreativas, deporte y cultura",0.217
+09520,Medios audiovisuales y descarga de música y películas,09,grupo,"Actividades recreativas, deporte y cultura",0.158
+09610,"Cines, teatros y espectáculos",0961,clase,"Cines, teatros y salas de conciertos",4.661
+09620,"Museos, bibliotecas y parques zoológicos",0962,clase,"Museos, bibliotecas y sitios culturales",0.618
+09630,Servicios fotográficos,0963,clase,Servicios fotográficos,0.213
+09690,Otros servicios culturales,096,subgrupo,Servicios culturales,0.928
+09711,Libros educativos y de texto,09711,subclase,Libros educativos y libros de texto,1.174
+09719,Otros libros,09719,subclase,Otros libros,1.9
+09721,Periódicos,0972,clase,Periódicos y otras publicaciones periódicas,0.572
+09722,Revistas,0972,clase,Periódicos y otras publicaciones periódicas,0.215
+09730,Impresos diversos,097,subgrupo,"Periódicos, libros y artículos de papelería",0.062
+09740,Artículos de papelería y pintura,0974,clase,Artículos de papelería y material de dibujo,1.639
+09801,Paquetes turísticos nacionales,0980,clase,Paquetes turísticos,7.34
+09802,Paquetes turísticos internacionales,0980,clase,Paquetes turísticos,7.823
+10101,Primer ciclo de educación infantil (0-3 años),10101,subclase,Educación Infantil,1.225
+10102,Segundo ciclo de educación infantil (3-6 años),10101,subclase,Educación Infantil,0.846
+10103,Educación primaria,10102,subclase,Educación Primaria,2.526
+10201,"Educación secundaria obligatoria: cursos 1º, 2º y 3º",1020,clase,Educación Secundaria,1.108
+10202,Educación secundaria obligatoria: 4º curso,1020,clase,Educación Secundaria,0.655
+10203,Bachillerato,1020,clase,Educación Secundaria,1.051
+10204,"Formación profesional de grado medio, formación profesional básica y otras enseñanzas secundarias profesionales",1020,clase,Educación Secundaria,0.579
+10300,Educación postsecundaria no obligatoria,10,grupo,Enseñanza,0.027
+10401,Formación profesional de grado superior y otras enseñanzas equivalentes,1040,clase,Educación Superior,1.131
+10402,Grados universitarios de 240 créditos ects y equivalentes,1040,clase,Educación Superior,3.354
+10403,"Grados universitarios de más de 240 créditos ects, másteres, especialidades en ciencias de la salud, doctorados y equivalentes",1040,clase,Educación Superior,3.608
+10501,Enseñanzas no regladas relacionadas con el primer ciclo de educación infantil (0-3 años),1050,clase,Educación no reglada y no formal,0.056
+10502,Enseñanzas no regladas relacionadas con el segundo ciclo de educación infantil (3-6 años),1050,clase,Educación no reglada y no formal,0.115
+10503,Enseñanzas no regladas relacionadas con la educación primaria,1050,clase,Educación no reglada y no formal,0.785
+10504,"Enseñanzas no regladas relacionadas con la educación secundaria obligatoria: cursos 1º, 2º y 3º",1050,clase,Educación no reglada y no formal,0.493
+10505,Enseñanzas no regladas relacionadas con la educación secundaria obligatoria: 4º curso,1050,clase,Educación no reglada y no formal,0.225
+10506,Enseñanzas no regladas relacionadas con bachillerato,1050,clase,Educación no reglada y no formal,0.348
+10507,Enseñanzas no regladas relacionadas con formación profesional de grado medio y similares,1050,clase,Educación no reglada y no formal,0.07
+10508,Enseñanzas no regladas relacionadas con formación profesional de grado superior y equivalentes,1050,clase,Educación no reglada y no formal,0.079
+10509,Enseñanzas no regladas relacionadas con grados universitarios de 240 créditos ects y equivalentes,1050,clase,Educación no reglada y no formal,0.258
+1050A,"Enseñanzas no regladas relacionadas con grados universitarios de más de 240 créditos ects, másteres, especialidades en ciencias de la salud, doctorados y equivalentes",1050,clase,Educación no reglada y no formal,0.223
+1050B,Educación no formal,1050,clase,Educación no reglada y no formal,1.956
+11111,Menú del día en bares y restaurantes,11111,subclase,"Restaurantes, cafés y establecimientos similares",6.755
+11112,Comidas y cenas en restaurantes,11111,subclase,"Restaurantes, cafés y establecimientos similares",39.159
+11113,Consumiciones en bares y cafeterías,11111,subclase,"Restaurantes, cafés y establecimientos similares",38.145
+11114,Consumiciones en pubs y discotecas,11111,subclase,"Restaurantes, cafés y establecimientos similares",0.865
+11115,"Banquetes, ceremonias y otras celebraciones",11111,subclase,"Restaurantes, cafés y establecimientos similares",5.118
+11116,Servicios de comida rápida y comida para llevar,11112,subclase,Establecimientos de comida rápida,9.838
+11121,Comedores escolares y universitarios,1112,clase,Comedores y cafeterías,3.27
+11122,Comedores (excepto escolares y universitarios),1112,clase,Comedores y cafeterías,0.202
+11123,Comidas y bebidas en otros hogares,1112,clase,Comedores y cafeterías,0.071
+11201,"Servicios de alojamiento en hoteles, moteles y hostales",11201,subclase,"Hoteles, apartamentos y servicios de alojamiento similares",12.215
+11202,"Camping, albergues y similares",11202,subclase,"Centros de vacaciones, campings, albergues juveniles y servicios de alojamiento similares",0.988
+11203,Servicios de alojamiento en apartamentos vacacionales,11201,subclase,"Hoteles, apartamentos y servicios de alojamiento similares",4.799
+11204,Servicios de alojamiento por motivos de enseñanza,11203,subclase,"Servicios de alojamiento en internados, universidades y otros establecimientos educativos",1.251
+11209,Otros gastos de alojamiento,1120,clase,Servicios de alojamiento,0
+12111,Seguro de accidente,1211,clase,Seguro de decesos y accidentes,0.147
+12112,Seguro de enterramiento,1211,clase,Seguro de decesos y accidentes,5.49
+12120,Seguros de enfermedad,1212,clase,Seguro relacionado con la salud,11.447
+12131,Seguros ligados a la vivienda (vivienda principal),121,subgrupo,Seguros,8.832
+12132,Seguros ligados a la vivienda (otras viviendas),121,subgrupo,Seguros,0.851
+12141,Seguros de vehículos,1214,clase,Seguro relacionado con el transporte,19.211
+12142,Seguros de viaje y equipaje,1214,clase,Seguro relacionado con el transporte,0.051
+12191,Seguro de responsabilidad civil,121,subgrupo,Seguros,0.067
+12199,Otros seguros,121,subgrupo,Seguros,0.457
+12220,Pagos por los servicios financieros de bancos y cajas de ahorro,1222,clase,Servicios financieros de bancos,0.641
+12291,Cobros por envío de dinero,122,subgrupo,Servicios financieros,0.019
+12299,Otros servicios financieros,122,subgrupo,Servicios financieros,0.085
+13111,Aparatos eléctricos para el cuidado personal,1311,clase,Aparatos eléctricos para cuidado personal,1.027
+13112,Reparación de aparatos eléctricos para el cuidado personal,1311,clase,Aparatos eléctricos para cuidado personal,0
+13121,Artículos no eléctricos para el cuidado personal,1312,clase,"Otros aparatos, artículos y productos para cuidado personal",1.137
+13122,Productos de aseo personal,1312,clase,"Otros aparatos, artículos y productos para cuidado personal",17.484
+13131,Peluquería,13131,subclase,Peluquerías,11.637
+13132,Tratamientos de estética personal,13132,subclase,Tratamientos de estética,2.73
+13211,Joyería y bisutería,1321,clase,Joyería y relojes de pulsera,1.663
+13212,Relojería,1321,clase,Joyería y relojes de pulsera,0.464
+13213,"Reparación de joyería, bisutería y relojería",1321,clase,Joyería y relojes de pulsera,0.097
+13220,Artículos religiosos,132,subgrupo,Otros efectos personales,0.015
+13291,"Artículos de viaje, bolsos y bolsas de uso personal",1329,clase,Otros efectos personales n.c.o.p.,1.742
+13292,Artículos para bebé,1329,clase,Otros efectos personales n.c.o.p.,0.782
+13293,Artículos funerarios,1329,clase,Otros efectos personales n.c.o.p.,0.21
+13294,Reparación de otros efectos personales,1329,clase,Otros efectos personales n.c.o.p.,0
+13299,Otros artículos personales,1329,clase,Otros efectos personales n.c.o.p.,0.804
+13301,Servicios de cuidado de niños,1330,clase,Protección social,0.153
+13302,Residencias para personas dependientes,13302,subclase,Residencias para personas mayores y residencias para personas con discapacidad,0.867
+13303,Servicios de cuidado y mantenimiento de personas dependientes en su hogar,13303,subclase,Servicios de asistencia a domicilio para personas mayores y personas con discapacidad,1.061
+13309,Otros servicios de protección social,1330,clase,Protección social,0.051
+13901,Prostitución y similares,1390,clase,Otros servicios,0
+13902,Servicios religiosos,1390,clase,Otros servicios,0.017
+13903,Tasas administrativas,1390,clase,Otros servicios,0.26
+13904,Servicios jurídicos y contables,1390,clase,Otros servicios,3.109
+13905,Servicios funerarios,1390,clase,Otros servicios,0.473
+13906,Dinero de bolsillo a menores residentes en el hogar,1390,clase,Otros servicios,0.092
+13907,Remesas a miembros del hogar no residentes en la vivienda,1390,clase,Otros servicios,0.14
+13909,Otros servicios no declarados anteriormente,1390,clase,Otros servicios,0.283
